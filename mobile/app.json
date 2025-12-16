@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "alas-chiquitanas",
+    "slug": "alas-chiquitanas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/App_icon_v2.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/App_icon_v2.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/App_icon_v2.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
